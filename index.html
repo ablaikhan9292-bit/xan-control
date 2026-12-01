@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/xan-control/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#09090b" />
+    <meta
+      name="description"
+      content="XAN CONTROL — управление, учёт и контроль для малого и среднего бизнеса."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>XAN CONTROL</title>
+    <script>
+      ;(function (locationRef) {
+        if (locationRef.search[1] !== '/') return
+        var decoded = locationRef.search
+          .slice(1)
+          .split('&')
+          .map(function (part) {
+            return part.replace(/~and~/g, '&')
+          })
+          .join('?')
+        window.history.replaceState(
+          null,
+          '',
+          locationRef.pathname.slice(0, -1) + decoded + locationRef.hash,
+        )
+      })(window.location)
+    </script>
+    <script type="module" crossorigin src="/xan-control/assets/index-DXRvZgz9.js"></script>
+    <link rel="stylesheet" crossorigin href="/xan-control/assets/index-BhtRWbfa.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
